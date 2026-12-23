@@ -1,0 +1,1 @@
+{"name":"LinkGuide","short_name":"LinkGuide","description":"Accessible, offline-first home connectivity help","start_url":"./","scope":"./","display":"standalone","background_color":"#edf2ed","theme_color":"#12362d","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
